@@ -1,0 +1,168 @@
+<club xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" nom="Info_Tech" xsi:noNamespaceSchemaLocation="club.xsd">
+
+  <categories>
+    <categorie id="C1" libelle="Intelligence Artificielle"/>
+    <categorie id="C2" libelle="Développement Web"/>
+    <categorie id="C3" libelle="Sécurité Informatique"/>
+    <categorie id="C4" libelle="Réseaux et Systèmes"/>
+    <categorie id="C5" libelle="Génie Logiciel"/>
+  </categories>
+
+  <membres>
+    <membre id="M001" categorieRef="C1">
+      <nom>Mouradi</nom>
+      <prenom>Ahmed</prenom>
+      <email>a.mouradi@club.dz</email>
+    </membre>
+    <membre id="M002" categorieRef="C1">
+      <nom>Moussaoui</nom>
+      <prenom>Rayane</prenom>
+      <email>r.moussaoui@club.dz</email>
+    </membre>
+    <membre id="M003" categorieRef="C1">
+      <nom>Mahboub</nom>
+      <prenom>Karim</prenom>
+      <email>k.mahboub@club.dz</email>
+    </membre>
+
+    <membre id="M004" categorieRef="C2">
+      <nom>Amrani</nom>
+      <prenom>Asma</prenom>
+      <email>a.amrani@club.dz</email>
+    </membre>
+    <membre id="M005" categorieRef="C2">
+      <nom>Bouzidi</nom>
+      <prenom>Sohaib</prenom>
+      <email>s.bouzidi@club.dz</email>
+    </membre>
+    <membre id="M006" categorieRef="C2">
+      <nom>Hadji</nom>
+      <prenom>Maroua</prenom>
+      <email>m.hadji@club.dz</email>
+    </membre>
+
+    <membre id="M007" categorieRef="C3">
+      <nom>Souisi</nom>
+      <prenom>Wahid</prenom>
+      <email>w.souisi@club.dz</email>
+    </membre>
+    <membre id="M008" categorieRef="C3">
+      <nom>Boudjadar</nom>
+      <prenom>Samir</prenom>
+      <email>s.boudjadar@club.dz</email>
+    </membre>
+    <membre id="M009" categorieRef="C3">
+      <nom>Zighoud</nom>
+      <prenom>Fatima</prenom>
+      <email>f.zighoud@club.dz</email>
+    </membre>
+
+    <membre id="M010" categorieRef="C3">
+      <nom>Medaif</nom>
+      <prenom>Meriem</prenom>
+      <email>m.medaif@club.dz</email>
+    </membre>
+    <membre id="M011" categorieRef="C4">
+      <nom>Hadji</nom>
+      <prenom>Oussama</prenom>
+      <email>o.hadji@club.dz</email>
+    </membre>
+    <membre id="M012" categorieRef="C4">
+        <nom>Benyoucef</nom>
+        <prenom>Anouar</prenom>
+        <email>a.benyoucef@club.dz</email>
+      </membre>
+      <membre id="M013" categorieRef="C4">
+        <nom>Saidi</nom>
+        <prenom>Ahmed</prenom>
+        <email>a.saidi@club.dz</email>
+      </membre>
+  
+      <membre id="M014" categorieRef="C5">
+        <nom>Khoudir</nom>
+        <prenom>Imane</prenom>
+        <email>i.khoudir@club.dz</email>
+      </membre>
+  
+      <membre id="M015" categorieRef="C5">
+        <nom>Mabrouki</nom>
+        <prenom>Amine</prenom>
+        <email>a.mabrouki@club.dz</email>
+      </membre>
+  </membres>
+
+  <concours>
+    <concours id="CO1" categorieRef="C1" date="2026-03-15" coefficient="2.5">
+      <titre>Hackathon IA — Printemps 2026</titre>
+      <participants>
+        <participant membreRef="M001">
+          <complexite>85</complexite>
+          <tempsExecution>120</tempsExecution>
+        </participant>
+        <participant membreRef="M002">
+          <complexite>90</complexite>
+          <tempsExecution>95</tempsExecution>
+        </participant>
+        <participant membreRef="M003">
+          <complexite>75</complexite>
+          <tempsExecution>150</tempsExecution>
+        </participant>
+      </participants>
+    </concours>
+
+    <concours id="CO2" categorieRef="C2" date="2026-04-10" coefficient="2.0">
+      <titre>Web Dev Challenge 2026</titre>
+      <participants>
+        <participant membreRef="M004">
+          <complexite>65</complexite>
+          <tempsExecution>450</tempsExecution>
+        </participant>
+        <participant membreRef="M005">
+          <complexite>70</complexite>
+          <tempsExecution>420</tempsExecution>
+        </participant>
+        <participant membreRef="M006">
+          <complexite>85</complexite>
+          <tempsExecution>380</tempsExecution>
+        </participant>
+      </participants>
+    </concours>
+
+    <concours id="CO3" categorieRef="C3" date="2026-05-20" coefficient="2.0">
+      <titre>CTF Sécurité — Mai 2026</titre>
+      <participants>
+        <participant membreRef="M007">
+          <complexite>60</complexite>
+          <tempsExecution>300</tempsExecution>
+        </participant>
+        <participant membreRef="M008">
+          <complexite>75</complexite>
+          <tempsExecution>250</tempsExecution>
+        </participant>
+        <participant membreRef="M009">
+          <complexite>80</complexite>
+          <tempsExecution>280</tempsExecution>
+        </participant>
+      </participants>
+    </concours>
+
+    <concours id="CO4" categorieRef="C4" date="2026-06-05" coefficient="1.8">
+      <titre>Challenge Réseaux — Juin 2026</titre>
+      <participants>
+        <participant membreRef="M010">
+          <complexite>70</complexite>
+          <tempsExecution>180</tempsExecution>
+        </participant>
+        <participant membreRef="M011">
+          <complexite>80</complexite>
+          <tempsExecution>160</tempsExecution>
+        </participant>
+      </participants>
+    </concours>
+    <concours id="CO5" categorieRef="C5" date="2026-09-22" coefficient="2.2">
+      <titre>Génie Logiciel &amp; Architecture Cup 2026</titre>
+      <participants>
+        </participants>
+    </concours>
+  </concours>
+</club>
